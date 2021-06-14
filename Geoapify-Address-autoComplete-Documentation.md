@@ -23,6 +23,8 @@ After installing the control solution in your Powerapps environment, add the con
 
 To do so, using the classing interface, add a text field on the table form and click on controls and add the geoapify Address auto complete
 
+![alt text](https://github.com/ahmadnsam/pcf-geoapify-address-auto/blob/master/form.png?raw=true)
+
 Properties:
 1. Full address, is the field you're putting the control on
 2. geoapify API key you created
@@ -39,3 +41,6 @@ Address properties: all of them are optional, when you select an address on the 
 8- Street 1
 9- Street 2
 
+
+
+![alt text](https://github.com/ahmadnsam/pcf-geoapify-address-auto/blob/master/ezgif.com-gif-maker.gif?raw=true)
